@@ -1,0 +1,25 @@
+{
+ "steps": 4000000,
+ "parallel": 3,
+ "agents": 8,
+ "seed": 0,
+ "init": "runs/mountain_v4ft/best/model.zip",
+ "lr": [
+  0.0001,
+  1e-05
+ ],
+ "ent_coef": 0.005,
+ "patience": 30,
+ "beat": 26.3166666666665,
+ "pb": null,
+ "practice": 0.2,
+ "min_std": 0.0,
+ "vary": 0.0,
+ "sil": 0.0,
+ "pb_standard": "runs/mountain_v7/pb_standard",
+ "pb_back_edge": "runs/mountain_v7/pb_back_edge",
+ "pb_reward_only": true,
+ "start_mix": "0.45,0.40,0.15",
+ "practice_from": "back_edge",
+ "standard_bar": 27.015
+}

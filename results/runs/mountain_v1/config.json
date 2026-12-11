@@ -1,0 +1,6 @@
+{
+ "steps": 10000000,
+ "parallel": 3,
+ "agents": 8,
+ "seed": 0
+}

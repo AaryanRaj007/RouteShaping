@@ -1,0 +1,14 @@
+{
+ "steps": 15000000,
+ "parallel": 3,
+ "agents": 8,
+ "seed": 0,
+ "init": null,
+ "lr": [
+  0.0003,
+  3e-05
+ ],
+ "ent_coef": 0.01,
+ "patience": 30,
+ "beat": null
+}

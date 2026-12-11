@@ -1,0 +1,10 @@
+run,physics,planned_steps,init_from,stopped
+v1,classic,10000000,,
+v2,classic,10000000,,no improvement
+v3,classic,10000000,v2,no improvement
+v4,classic,15000000,,no improvement
+v4ft,classic,5000000,v4,no improvement
+v5,classic,10000000,v4ft,no improvement
+v6,classic,10000000,v5,no improvement
+v7,classic,4000000,v4ft,
+p1,pro_v1,15000000,,no improvement

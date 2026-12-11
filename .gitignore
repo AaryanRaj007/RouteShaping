@@ -1,0 +1,39 @@
+# Godot and uv binaries (install them yourself, see docs/SETUP.md). The project's
+# Python scripts in tools/*.py are tracked.
+tools/godot
+tools/godot.exe
+tools/Godot.app/
+tools/Godot*.exe
+tools/Godot_v*
+tools/uv
+tools/uv.exe
+tools/uvx
+tools/python/
+tools/uv-cache/
+
+# Python
+python/.venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Godot caches and builds
+godot/.godot/
+builds/
+*.translation
+
+# Your own training runs, swarm data and backups (large). The small published results
+# are in results/.
+/runs/
+/data/
+backups/
+
+# The original truck model is not redistributed (see THIRD_PARTY.md).
+godot/assets/truck/*
+!godot/assets/truck/truck_model.glb
+!godot/assets/truck/truck_model.glb.import
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+{
+ "steps": 15000000,
+ "parallel": 3,
+ "agents": 8,
+ "seed": 0,
+ "init": null,
+ "lr": [
+  0.0003,
+  3e-05
+ ],
+ "ent_coef": 0.01,
+ "patience": 30,
+ "beat": null,
+ "pb": null,
+ "practice": 0.2,
+ "min_std": 0.0,
+ "vary": 0.0,
+ "sil": 0.0,
+ "pb_standard": "runs/mountain_p1/pb_standard",
+ "pb_back_edge": "runs/mountain_p1/pb_back_edge",
+ "pb_reward_only": true,
+ "start_mix": "0.6,0.4,0",
+ "practice_from": "back_edge",
+ "standard_bar": null,
+ "physics": "pro_v1"
+}

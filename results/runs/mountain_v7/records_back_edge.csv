@@ -1,0 +1,4 @@
+summit_time_s,step,route_length_m,max_speed_kmh,wall_clock,replay,source
+25.900,41208,569.4,91.3,2026-12-12 00:50:34,record_41208.json,train
+25.867,233616,570.2,90.9,2026-12-12 00:52:05,record_233616.json,train
+25.717,649008,570.5,92.5,2026-12-12 00:55:08,record_649008.json,train

@@ -1,0 +1,13 @@
+RouteShaping
+Copyright (c) 2026 [YOUR NAME]
+
+The truck model used during development is NOT included in this repository.
+
+It was a monster truck model by amogusstrikesback2 on Sketchfab, licensed CC BY 4.0
+(source: https://sketchfab.com/models/7e4f8f59f69647c2a51466e49723a053).
+It is left out because it depicts a real, trademarked vehicle. The repository ships a
+stand-in truck made of boxes and cylinders (godot/assets/truck/truck_model.glb, built by
+tools/make_standin_truck.py) with the same wheel positions, so the physics and every
+published number are unchanged. To use another model, see docs/HOW_TO_MAKE_YOUR_OWN.md.
+
+Third-party software and assets are listed with their licenses in THIRD_PARTY.md.

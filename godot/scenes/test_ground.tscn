@@ -1,0 +1,383 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/truck.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/chase_camera.gd" id="2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sky_mat"]
+
+[sub_resource type="Sky" id="sky"]
+sky_material = SubResource("sky_mat")
+
+[sub_resource type="Environment" id="env"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 3
+tonemap_mode = 2
+
+[sub_resource type="Shader" id="grid_shader"]
+code = "shader_type spatial;
+uniform vec3 color_a : source_color = vec3(0.42, 0.47, 0.33);
+uniform vec3 color_b : source_color = vec3(0.35, 0.40, 0.28);
+varying vec3 world_pos;
+void vertex() { world_pos = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz; }
+void fragment() {
+	vec2 cell = floor(world_pos.xz / 4.0);
+	ALBEDO = mix(color_a, color_b, mod(cell.x + cell.y, 2.0));
+	ROUGHNESS = 0.95;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="grid"]
+shader = SubResource("grid_shader")
+
+[sub_resource type="StandardMaterial3D" id="ramp_mat"]
+albedo_color = Color(0.75, 0.55, 0.3, 1)
+
+[sub_resource type="StandardMaterial3D" id="bump_mat"]
+albedo_color = Color(0.5, 0.5, 0.55, 1)
+
+[sub_resource type="StandardMaterial3D" id="mud_mat"]
+albedo_color = Color(0.33, 0.22, 0.12, 1)
+roughness = 0.6
+
+[sub_resource type="StandardMaterial3D" id="grass_mat"]
+albedo_color = Color(0.25, 0.5, 0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="rock_mat"]
+albedo_color = Color(0.55, 0.55, 0.52, 1)
+
+[sub_resource type="StandardMaterial3D" id="road_bump_mat"]
+albedo_color = Color(0.62, 0.48, 0.32, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="sign_post"]
+size = Vector3(0.2, 2.1, 0.2)
+
+[sub_resource type="BoxMesh" id="sign_board"]
+size = Vector3(1.6, 1.0, 0.1)
+
+[sub_resource type="BoxMesh" id="start_stripe"]
+size = Vector3(6, 0.02, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="sec1_mat"]
+albedo_color = Color(0.2, 0.8, 0.3, 1)
+
+[sub_resource type="StandardMaterial3D" id="sec2_mat"]
+albedo_color = Color(0.95, 0.8, 0.1, 1)
+
+[sub_resource type="StandardMaterial3D" id="sec3_mat"]
+albedo_color = Color(0.9, 0.2, 0.15, 1)
+
+[node name="TestGround" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-50, 30, 0)
+shadow_enabled = true
+
+[node name="Ground" type="CSGCombiner3D" parent="."]
+use_collision = true
+
+[node name="Floor" type="CSGBox3D" parent="Ground"]
+position = Vector3(0, -1, 0)
+size = Vector3(300, 2, 300)
+material = SubResource("grid")
+
+[node name="Ramp15" type="CSGBox3D" parent="Ground"]
+position = Vector3(0, 1.6, 45)
+rotation_degrees = Vector3(-15, 0, 0)
+size = Vector3(12, 1, 16)
+material = SubResource("ramp_mat")
+
+[node name="KickerUp" type="CSGBox3D" parent="Ground"]
+position = Vector3(-40, 1.92, 30)
+rotation_degrees = Vector3(-22, 0, 0)
+size = Vector3(10, 1, 14)
+material = SubResource("ramp_mat")
+
+[node name="TableTop" type="CSGBox3D" parent="Ground"]
+position = Vector3(-40, 2.5, 46)
+size = Vector3(10, 5, 20)
+material = SubResource("ramp_mat")
+
+[node name="KickerDown" type="CSGBox3D" parent="Ground"]
+position = Vector3(-40, 1.92, 62)
+rotation_degrees = Vector3(22, 0, 0)
+size = Vector3(10, 1, 14)
+material = SubResource("ramp_mat")
+
+[node name="Bump1" type="CSGCylinder3D" parent="Ground"]
+position = Vector3(40, -0.3, 20)
+rotation_degrees = Vector3(0, 0, 90)
+radius = 1.0
+height = 12.0
+material = SubResource("bump_mat")
+
+[node name="Bump2" type="CSGCylinder3D" parent="Ground"]
+position = Vector3(40, -0.3, 27)
+rotation_degrees = Vector3(0, 0, 90)
+radius = 1.0
+height = 12.0
+material = SubResource("bump_mat")
+
+[node name="Bump3" type="CSGCylinder3D" parent="Ground"]
+position = Vector3(40, -0.3, 34)
+rotation_degrees = Vector3(0, 0, 90)
+radius = 1.0
+height = 12.0
+material = SubResource("bump_mat")
+
+[node name="Bump4" type="CSGCylinder3D" parent="Ground"]
+position = Vector3(40, -0.3, 41)
+rotation_degrees = Vector3(0, 0, 90)
+radius = 1.0
+height = 12.0
+material = SubResource("bump_mat")
+
+[node name="Rock1" type="CSGSphere3D" parent="Ground"]
+position = Vector3(15, -1.2, 80)
+radius = 2.5
+material = SubResource("bump_mat")
+
+[node name="Rock2" type="CSGSphere3D" parent="Ground"]
+position = Vector3(25, -1.5, 90)
+radius = 3.0
+material = SubResource("bump_mat")
+
+[node name="Rock3" type="CSGSphere3D" parent="Ground"]
+position = Vector3(5, -1.0, 95)
+radius = 2.0
+material = SubResource("bump_mat")
+
+[node name="BankedWall" type="CSGBox3D" parent="Ground"]
+position = Vector3(80, 2, 40)
+rotation_degrees = Vector3(0, 0, -35)
+size = Vector3(1, 14, 80)
+material = SubResource("ramp_mat")
+
+[node name="MudPit" type="CSGCombiner3D" parent="."]
+use_collision = true
+metadata/surface = 3
+
+[node name="Patch" type="CSGBox3D" parent="MudPit"]
+position = Vector3(0, -0.23, -45)
+size = Vector3(24, 0.5, 24)
+material = SubResource("mud_mat")
+
+[node name="GrassField" type="CSGCombiner3D" parent="."]
+use_collision = true
+metadata/surface = 1
+
+[node name="Patch" type="CSGBox3D" parent="GrassField"]
+position = Vector3(-60, -0.23, -45)
+size = Vector3(40, 0.5, 40)
+material = SubResource("grass_mat")
+
+[node name="RockSlab" type="CSGCombiner3D" parent="."]
+use_collision = true
+metadata/surface = 2
+
+[node name="Patch" type="CSGBox3D" parent="RockSlab"]
+position = Vector3(60, -0.23, -45)
+size = Vector3(40, 0.5, 40)
+material = SubResource("rock_mat")
+
+[node name="SuspensionRoad" type="CSGCombiner3D" parent="."]
+use_collision = true
+metadata/surface = 0
+
+[node name="S1Bump1L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -2.0583, 1.000)
+radius = 2.2083
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S1Bump2R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -2.0583, 4.520)
+radius = 2.2083
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S1Bump3L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -2.0583, 8.040)
+radius = 2.2083
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S1Bump4R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -2.0583, 11.560)
+radius = 2.2083
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S1Bump5L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -2.0583, 15.080)
+radius = 2.2083
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S1Bump6R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -2.0583, 18.600)
+radius = 2.2083
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S2Bump1L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -1.8667, 21.000)
+radius = 2.1667
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S2Bump2R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -1.8667, 26.000)
+radius = 2.1667
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S2Bump3L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -1.8667, 31.000)
+radius = 2.1667
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S2Bump4R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -1.8667, 36.000)
+radius = 2.1667
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S3Bump1L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -1.6528, 41.000)
+radius = 2.1028
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S3Bump2R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -1.6528, 45.000)
+radius = 2.1028
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S3Bump3L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -1.6528, 49.000)
+radius = 2.1028
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S3Bump4R" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -131.500, -1.6528, 53.000)
+radius = 2.1028
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="S3Bump5L" type="CSGCylinder3D" parent="SuspensionRoad"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -128.500, -1.6528, 57.000)
+radius = 2.1028
+height = 2.6
+sides = 48
+material = SubResource("road_bump_mat")
+
+[node name="SuspensionRoadSigns" type="Node3D" parent="."]
+
+[node name="Sign1Post" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 1.05, 0.0)
+mesh = SubResource("sign_post")
+surface_material_override/0 = SubResource("sec1_mat")
+
+[node name="Sign1Board" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 2.6, 0.0)
+mesh = SubResource("sign_board")
+surface_material_override/0 = SubResource("sec1_mat")
+
+[node name="Sign1Text" type="Label3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -134.0, 2.6, -0.07)
+pixel_size = 0.006
+outline_size = 8
+text = "SECTION 1\n0.15 m bumps\nevery 3.52 m"
+
+[node name="Sign1Stripe" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130.0, 0.01, 0.0)
+mesh = SubResource("start_stripe")
+surface_material_override/0 = SubResource("sec1_mat")
+
+[node name="Sign2Post" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 1.05, 20.0)
+mesh = SubResource("sign_post")
+surface_material_override/0 = SubResource("sec2_mat")
+
+[node name="Sign2Board" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 2.6, 20.0)
+mesh = SubResource("sign_board")
+surface_material_override/0 = SubResource("sec2_mat")
+
+[node name="Sign2Text" type="Label3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -134.0, 2.6, 19.93)
+pixel_size = 0.006
+outline_size = 8
+text = "SECTION 2\n0.30 m bumps\nevery 5 m"
+
+[node name="Sign2Stripe" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130.0, 0.01, 20.0)
+mesh = SubResource("start_stripe")
+surface_material_override/0 = SubResource("sec2_mat")
+
+[node name="Sign3Post" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 1.05, 40.0)
+mesh = SubResource("sign_post")
+surface_material_override/0 = SubResource("sec3_mat")
+
+[node name="Sign3Board" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 2.6, 40.0)
+mesh = SubResource("sign_board")
+surface_material_override/0 = SubResource("sec3_mat")
+
+[node name="Sign3Text" type="Label3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -134.0, 2.6, 39.93)
+pixel_size = 0.006
+outline_size = 8
+text = "SECTION 3\n0.45 m bumps\nevery 4 m"
+
+[node name="Sign3Stripe" type="MeshInstance3D" parent="SuspensionRoadSigns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130.0, 0.01, 40.0)
+mesh = SubResource("start_stripe")
+surface_material_override/0 = SubResource("sec3_mat")
+
+[node name="Truck" parent="." instance=ExtResource("1")]
+position = Vector3(0, 1.1, 0)
+
+[node name="ChaseCamera" type="Camera3D" parent="." node_paths=PackedStringArray("target", "speed_label")]
+position = Vector3(0, 6, -13)
+current = true
+far = 1000.0
+script = ExtResource("2")
+target = NodePath("../Truck")
+speed_label = NodePath("../HUD/Speed")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Speed" type="Label" parent="HUD"]
+offset_left = 16.0
+offset_top = 12.0
+theme_override_font_sizes/font_size = 32
+text = "0 km/h"
+
+[node name="Help" type="Label" parent="HUD"]
+offset_left = 16.0
+offset_top = 56.0
+text = "W/S or arrows: throttle / brake-reverse   A/D: steer   Space: brake   R: flip upright   Backspace: back to start   F3: debug overlay\nBehind the start: grass, mud, rock. Suspension test road: 130 m to your right (x = -130), runs the same way you face. Everything else is dirt."

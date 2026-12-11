@@ -1,0 +1,14 @@
+{
+ "steps": 5000000,
+ "parallel": 3,
+ "agents": 8,
+ "seed": 0,
+ "init": "runs/mountain_v4/best/model.zip",
+ "lr": [
+  0.0001,
+  1e-05
+ ],
+ "ent_coef": 0.005,
+ "patience": 50,
+ "beat": 26.4166666666664
+}

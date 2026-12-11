@@ -1,0 +1,88 @@
+{
+ "loops": [
+  {
+   "file": "engine_on_800.wav",
+   "mode": "on",
+   "rpm": 800.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_on_1100.wav",
+   "mode": "on",
+   "rpm": 1100.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_on_1500.wav",
+   "mode": "on",
+   "rpm": 1500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_on_2000.wav",
+   "mode": "on",
+   "rpm": 2000.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_on_2500.wav",
+   "mode": "on",
+   "rpm": 2500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_on_3500.wav",
+   "mode": "on",
+   "rpm": 3500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_on_4500.wav",
+   "mode": "on",
+   "rpm": 4500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_800.wav",
+   "mode": "off",
+   "rpm": 800.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_1100.wav",
+   "mode": "off",
+   "rpm": 1100.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_1500.wav",
+   "mode": "off",
+   "rpm": 1500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_2000.wav",
+   "mode": "off",
+   "rpm": 2000.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_2500.wav",
+   "mode": "off",
+   "rpm": 2500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_3500.wav",
+   "mode": "off",
+   "rpm": 3500.0,
+   "samples": 52920
+  },
+  {
+   "file": "engine_off_4500.wav",
+   "mode": "off",
+   "rpm": 4500.0,
+   "samples": 52920
+  }
+ ]
+}

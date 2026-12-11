@@ -1,0 +1,19 @@
+{
+ "steps": 10000000,
+ "parallel": 3,
+ "agents": 8,
+ "seed": 0,
+ "init": "runs/mountain_v5/checkpoints/step_5000016.zip",
+ "lr": [
+  0.0001,
+  1e-05
+ ],
+ "ent_coef": 0.01,
+ "patience": 50,
+ "beat": 26.3166666666665,
+ "pb": "runs/mountain_v6/pb",
+ "practice": 0.5,
+ "min_std": 0.15,
+ "vary": 0.5,
+ "sil": 0.1
+}

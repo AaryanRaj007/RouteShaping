@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/swarm_view.gd" id="1_swarm"]
+[ext_resource type="PackedScene" path="res://scenes/mountain.tscn" id="2_mtn"]
+[ext_resource type="Script" path="res://addons/godot_rl_agents/sync.gd" id="3_sync"]
+
+[node name="SwarmView" type="Node3D"]
+script = ExtResource("1_swarm")
+
+[node name="Mountain" parent="." instance=ExtResource("2_mtn")]
+
+[node name="Sync" type="Node" parent="."]
+process_physics_priority = 10
+script = ExtResource("3_sync")
+action_repeat = 3

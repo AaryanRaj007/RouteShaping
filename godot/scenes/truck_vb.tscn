@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/truck_vb.gd" id="1"]
+[ext_resource type="Resource" path="res://scenes/truck_vb_tuning.tres" id="2"]
+[ext_resource type="PackedScene" path="res://assets/truck/truck_model.glb" id="3"]
+
+[sub_resource type="BoxShape3D" id="body_box"]
+size = Vector3(2.2, 2.4, 4.8)
+
+[node name="TruckVB" type="VehicleBody3D"]
+mass = 4000.0
+script = ExtResource("1")
+tuning = ExtResource("2")
+
+[node name="Model" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.8, 0)
+
+[node name="BodyShape" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.53, -0.2)
+shape = SubResource("body_box")
+
+[node name="WheelFL" type="VehicleWheel3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.337, 0.25, 1.76)
+use_as_steering = true
+
+[node name="WheelFR" type="VehicleWheel3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.337, 0.25, 1.76)
+use_as_steering = true
+
+[node name="WheelBL" type="VehicleWheel3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.47, 0.25, -1.76)
+use_as_traction = true
+
+[node name="WheelBR" type="VehicleWheel3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.47, 0.25, -1.76)
+use_as_traction = true

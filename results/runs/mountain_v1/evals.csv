@@ -1,0 +1,101 @@
+step,success_rate,mean_summit_time_s,best_summit_time_s,ends,wall_clock
+100008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:36:05
+200016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:36:44
+300000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:37:24
+400008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:38:05
+500016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:38:47
+600000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:39:33
+700008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:40:15
+800016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:41:01
+900000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:41:48
+1000008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:42:37
+1100016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:43:25
+1200000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:44:11
+1300008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:44:57
+1400016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:45:45
+1500000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:46:33
+1600008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:47:20
+1700016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:48:10
+1800000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:49:05
+1900008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:50:02
+2000016,0.0,,,time limit|time limit|time limit|time limit|flipped|time limit|time limit|flipped|time limit|time limit,2026-12-10 20:50:58
+2100000,0.0,,,time limit|time limit|flipped|flipped|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:51:54
+2200008,0.0,,,time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:52:56
+2300016,0.0,,,flipped|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:53:59
+2400000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:54:59
+2500008,0.0,,,time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit,2026-12-10 20:55:57
+2600016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:56:54
+2700000,0.0,,,time limit|flipped|flipped|time limit|flipped|flipped|time limit|flipped|flipped|time limit,2026-12-10 20:57:52
+2800008,0.0,,,time limit|time limit|time limit|time limit|flipped|flipped|time limit|time limit|flipped|time limit,2026-12-10 20:58:54
+2900016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 20:59:49
+3000000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:00:44
+3100008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:01:37
+3200016,0.0,,,flipped|flipped|flipped|flipped|flipped|flipped|flipped|flipped|flipped|flipped,2026-12-10 21:02:14
+3300000,0.0,,,flipped|flipped|flipped|flipped|flipped|time limit|flipped|time limit|time limit|time limit,2026-12-10 21:02:59
+3400008,0.0,,,time limit|flipped|flipped|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:03:47
+3500016,0.0,,,time limit|flipped|time limit|time limit|flipped|time limit|flipped|time limit|flipped|time limit,2026-12-10 21:04:37
+3600000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:05:26
+3700008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:06:14
+3800016,0.0,,,time limit|time limit|time limit|time limit|flipped|time limit|flipped|time limit|flipped|time limit,2026-12-10 21:06:57
+3900000,0.0,,,time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit,2026-12-10 21:07:39
+4000008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:08:21
+4100016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:09:04
+4200000,0.0,,,time limit|flipped|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:09:48
+4300008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:10:33
+4400016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit,2026-12-10 21:11:19
+4500000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|flipped|flipped,2026-12-10 21:12:09
+4600008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:12:59
+4700016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:13:54
+4800000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|flipped,2026-12-10 21:14:43
+4900008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:15:31
+5000016,0.0,,,time limit|flipped|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit,2026-12-10 21:16:18
+5100000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:17:12
+5200008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:18:01
+5300016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit,2026-12-10 21:18:48
+5400000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:19:36
+5500008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:20:27
+5600016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:21:17
+5700000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:22:05
+5800008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:22:57
+5900016,0.0,,,time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit,2026-12-10 21:23:46
+6000000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:24:33
+6100008,0.0,,,flipped|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:25:19
+6200016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:26:06
+6300000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:26:53
+6400008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:27:40
+6500016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:28:30
+6600000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:29:25
+6700008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:30:22
+6800016,0.0,,,time limit|time limit|time limit|time limit|flipped|time limit|time limit|time limit|flipped|time limit,2026-12-10 21:31:18
+6900000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit|time limit,2026-12-10 21:32:05
+7000008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:32:47
+7100016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:33:28
+7200000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:34:09
+7300008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit,2026-12-10 21:34:52
+7400016,0.0,,,time limit|flipped|time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit,2026-12-10 21:35:43
+7500000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:36:25
+7600008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:37:06
+7700016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit,2026-12-10 21:37:48
+7800000,0.0,,,time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:38:31
+7900008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:39:14
+8000016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:39:58
+8100000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:40:44
+8200008,0.0,,,time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:41:29
+8300016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:42:14
+8400000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:43:01
+8500008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:43:47
+8600016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:44:32
+8700000,0.0,,,time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit|time limit|time limit,2026-12-10 21:45:17
+8800008,0.0,,,time limit|flipped|time limit|time limit|time limit|time limit|time limit|flipped|time limit|time limit,2026-12-10 21:46:05
+8900016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:46:52
+9000000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:47:37
+9100008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:48:23
+9200016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:49:09
+9300000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:49:56
+9400008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:50:43
+9500016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:51:30
+9600000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:52:17
+9700008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:53:03
+9800016,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:53:50
+9900000,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:54:36
+10000008,0.0,,,time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit|time limit,2026-12-10 21:55:22

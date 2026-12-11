@@ -1,0 +1,394 @@
+[gd_scene format=3]
+
+[ext_resource type="Terrain3DMaterial" path="res://assets/terrain_textures/material.tres" id="1_eydia"]
+[ext_resource type="Terrain3DAssets" path="res://assets/terrain_textures/assets.tres" id="2_ihy54"]
+[ext_resource type="PackedScene" path="res://scenes/truck.tscn" id="3_4a6jl"]
+[ext_resource type="Script" path="res://scripts/truck.gd" id="4_lb5ol"]
+[ext_resource type="Resource" path="res://scenes/truck_tuning.tres" id="5_dyvdd"]
+[ext_resource type="Script" path="res://scripts/chase_camera.gd" id="6_ns2mt"]
+[ext_resource type="Script" path="res://scripts/lap_manager.gd" id="7_hkep1"]
+[ext_resource type="Script" path="res://scripts/track_hud.gd" id="8_mdjv0"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws3xf"]
+
+[sub_resource type="Sky" id="Sky_48bvl"]
+sky_material = SubResource("ProceduralSkyMaterial_ws3xf")
+
+[sub_resource type="Environment" id="Environment_qycdi"]
+background_mode = 2
+sky = SubResource("Sky_48bvl")
+ambient_light_source = 3
+tonemap_mode = 2
+
+[sub_resource type="PhysicsMaterial" id="body_mat"]
+friction = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4767g"]
+size = Vector3(12, 8, 12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4hr63"]
+albedo_color = Color(0.2, 0.7, 0.25, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5mmcw"]
+top_radius = 0.3
+bottom_radius = 0.3
+height = 7.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c8x2l"]
+albedo_color = Color(0.2, 0.7, 0.25, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_loa5j"]
+top_radius = 0.3
+bottom_radius = 0.3
+height = 7.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ktyb"]
+albedo_color = Color(0.2, 0.7, 0.25, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bo3p6"]
+size = Vector3(12.6, 1.4, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o2vo6"]
+size = Vector3(13, 8, 5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vo1ax"]
+albedo_color = Color(0.85, 0.15, 0.1, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2oabi"]
+top_radius = 0.3
+bottom_radius = 0.3
+height = 7.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1rq3t"]
+albedo_color = Color(0.85, 0.15, 0.1, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7u2n0"]
+top_radius = 0.3
+bottom_radius = 0.3
+height = 7.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j4wra"]
+albedo_color = Color(0.85, 0.15, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tk4eg"]
+size = Vector3(13.6, 1.4, 0.3)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_s4inm"]
+height = 10.0
+radius = 14.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o84v3"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_px0ql"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 4.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_drqw1"]
+albedo_color = Color(1, 0.8, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5dia2"]
+size = Vector3(1.4, 0.9, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nijgw"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_m5ac6"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 4.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s3wkm"]
+albedo_color = Color(1, 0.8, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sqcnk"]
+size = Vector3(1.4, 0.9, 0.06)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_t3a7k"]
+height = 10.0
+radius = 14.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m8kkn"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4tf80"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 4.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5cvg8"]
+albedo_color = Color(1, 0.8, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xww4g"]
+size = Vector3(1.4, 0.9, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1aayr"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hpqk2"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 4.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b4c0h"]
+albedo_color = Color(1, 0.8, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xaoh5"]
+size = Vector3(1.4, 0.9, 0.06)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_r7uim"]
+height = 10.0
+radius = 14.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yspgg"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xb2fy"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 4.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ywr5y"]
+albedo_color = Color(1, 0.8, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lye7j"]
+size = Vector3(1.4, 0.9, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mcbn6"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nqsk5"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 4.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ebhji"]
+albedo_color = Color(1, 0.8, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nln8l"]
+size = Vector3(1.4, 0.9, 0.06)
+
+[node name="Track" type="Node3D" unique_id=1310643263]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=789836471]
+environment = SubResource("Environment_qycdi")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1933404759]
+transform = Transform3D(0.8660254, -0.38302222, 0.32139382, 0, 0.64278764, 0.76604444, -0.5, -0.66341394, 0.5566704, 0, 0, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 150.0
+
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=2131117011]
+data_directory = "res://terrain_data/track1"
+material = ExtResource("1_eydia")
+assets = ExtResource("2_ihy54")
+collision_mode = 3
+
+[node name="Truck" type="RigidBody3D" parent="." unique_id=59132637 instance=ExtResource("3_4a6jl")]
+transform = Transform3D(-0.09246704, 0, 0.99571574, 0, 1, 0, -0.99571574, 0, -0.09246704, -36.77589, 0.9, -162.71922)
+collision_layer = 2
+mass = 4000.0
+physics_material_override = SubResource("body_mat")
+script = ExtResource("4_lb5ol")
+tuning = ExtResource("5_dyvdd")
+
+[node name="SpawnArea" type="Area3D" parent="." unique_id=412115786]
+transform = Transform3D(-0.09246704, 0, 0.99571574, 0, 1, 0, -0.99571574, 0, -0.09246704, -36.77589, 0, -162.71922)
+monitoring = false
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="SpawnArea" unique_id=383209383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("BoxShape3D_4767g")
+
+[node name="PostR" type="MeshInstance3D" parent="SpawnArea" unique_id=950834725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 3.5, 6)
+material_override = SubResource("StandardMaterial3D_4hr63")
+mesh = SubResource("CylinderMesh_5mmcw")
+
+[node name="PostL" type="MeshInstance3D" parent="SpawnArea" unique_id=644777766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3.5, 6)
+material_override = SubResource("StandardMaterial3D_c8x2l")
+mesh = SubResource("CylinderMesh_loa5j")
+
+[node name="Banner" type="MeshInstance3D" parent="SpawnArea" unique_id=389748058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.2, 6)
+material_override = SubResource("StandardMaterial3D_8ktyb")
+mesh = SubResource("BoxMesh_bo3p6")
+
+[node name="TextBack" type="Label3D" parent="SpawnArea" unique_id=1932430911]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 7.2, 5.83)
+pixel_size = 0.02
+text = "START"
+font_size = 64
+
+[node name="TextFront" type="Label3D" parent="SpawnArea" unique_id=2099521381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.2, 6.17)
+pixel_size = 0.02
+text = "START"
+font_size = 64
+
+[node name="GoalArea" type="Area3D" parent="." unique_id=782523189]
+transform = Transform3D(0.03148925, 0, 0.9995041, 0, 1, 0, -0.9995041, 0, 0.03148925, 15, 0, -105)
+monitoring = false
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="GoalArea" unique_id=2043193882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("BoxShape3D_o2vo6")
+
+[node name="PostR" type="MeshInstance3D" parent="GoalArea" unique_id=1809065255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 3.5, 0)
+material_override = SubResource("StandardMaterial3D_vo1ax")
+mesh = SubResource("CylinderMesh_2oabi")
+
+[node name="PostL" type="MeshInstance3D" parent="GoalArea" unique_id=674266339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 3.5, 0)
+material_override = SubResource("StandardMaterial3D_1rq3t")
+mesh = SubResource("CylinderMesh_7u2n0")
+
+[node name="Banner" type="MeshInstance3D" parent="GoalArea" unique_id=1129523278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.2, 0)
+material_override = SubResource("StandardMaterial3D_j4wra")
+mesh = SubResource("BoxMesh_tk4eg")
+
+[node name="TextBack" type="Label3D" parent="GoalArea" unique_id=2143929079]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 7.2, -0.17)
+pixel_size = 0.02
+text = "FINISH"
+font_size = 64
+
+[node name="TextFront" type="Label3D" parent="GoalArea" unique_id=1912843900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.2, 0.17)
+pixel_size = 0.02
+text = "FINISH"
+font_size = 64
+
+[node name="Checkpoint1" type="Area3D" parent="." unique_id=2083267735]
+transform = Transform3D(0.9994462, 0, 0.033274826, 0, 1, 0, -0.033274826, 0, 0.9994462, 161.64874, 9.161729, -23.412725)
+monitoring = false
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="Checkpoint1" unique_id=1466219554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("CylinderShape3D_s4inm")
+
+[node name="PoleR" type="MeshInstance3D" parent="Checkpoint1" unique_id=920359084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.51, 2.25, 0)
+material_override = SubResource("StandardMaterial3D_o84v3")
+mesh = SubResource("CylinderMesh_px0ql")
+
+[node name="FlagR" type="MeshInstance3D" parent="Checkpoint1" unique_id=926855035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.76, 4, 0)
+material_override = SubResource("StandardMaterial3D_drqw1")
+mesh = SubResource("BoxMesh_5dia2")
+
+[node name="PoleL" type="MeshInstance3D" parent="Checkpoint1" unique_id=12074900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.51, 2.25, 0)
+material_override = SubResource("StandardMaterial3D_nijgw")
+mesh = SubResource("CylinderMesh_m5ac6")
+
+[node name="FlagL" type="MeshInstance3D" parent="Checkpoint1" unique_id=2040841204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.76, 4, 0)
+material_override = SubResource("StandardMaterial3D_s3wkm")
+mesh = SubResource("BoxMesh_sqcnk")
+
+[node name="Checkpoint2" type="Area3D" parent="." unique_id=1145556641]
+transform = Transform3D(-0.015830852, 0, -0.9998747, 0, 1, 0, 0.9998747, 0, -0.015830852, 19.593449, 32.896366, 150.24889)
+monitoring = false
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="Checkpoint2" unique_id=1684900013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("CylinderShape3D_t3a7k")
+
+[node name="PoleR" type="MeshInstance3D" parent="Checkpoint2" unique_id=400129600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.25, 0)
+material_override = SubResource("StandardMaterial3D_m8kkn")
+mesh = SubResource("CylinderMesh_4tf80")
+
+[node name="FlagR" type="MeshInstance3D" parent="Checkpoint2" unique_id=1131338124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.25, 4, 0)
+material_override = SubResource("StandardMaterial3D_5cvg8")
+mesh = SubResource("BoxMesh_xww4g")
+
+[node name="PoleL" type="MeshInstance3D" parent="Checkpoint2" unique_id=138552029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.25, 0)
+material_override = SubResource("StandardMaterial3D_1aayr")
+mesh = SubResource("CylinderMesh_hpqk2")
+
+[node name="FlagL" type="MeshInstance3D" parent="Checkpoint2" unique_id=1587373903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 4, 0)
+material_override = SubResource("StandardMaterial3D_b4c0h")
+mesh = SubResource("BoxMesh_xaoh5")
+
+[node name="Checkpoint3" type="Area3D" parent="." unique_id=580148328]
+transform = Transform3D(-0.95535123, 0, -0.29547247, 0, 1, 0, 0.29547247, 0, -0.95535123, -157.4546, 12.263637, -35.02599)
+monitoring = false
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="Checkpoint3" unique_id=1436372994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("CylinderShape3D_r7uim")
+
+[node name="PoleR" type="MeshInstance3D" parent="Checkpoint3" unique_id=1902373153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.25, 0)
+material_override = SubResource("StandardMaterial3D_yspgg")
+mesh = SubResource("CylinderMesh_xb2fy")
+
+[node name="FlagR" type="MeshInstance3D" parent="Checkpoint3" unique_id=1863155916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.25, 4, 0)
+material_override = SubResource("StandardMaterial3D_ywr5y")
+mesh = SubResource("BoxMesh_lye7j")
+
+[node name="PoleL" type="MeshInstance3D" parent="Checkpoint3" unique_id=459935066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.25, 0)
+material_override = SubResource("StandardMaterial3D_mcbn6")
+mesh = SubResource("CylinderMesh_nqsk5")
+
+[node name="FlagL" type="MeshInstance3D" parent="Checkpoint3" unique_id=708454792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 4, 0)
+material_override = SubResource("StandardMaterial3D_ebhji")
+mesh = SubResource("BoxMesh_nln8l")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1040015015]
+
+[node name="Speed" type="Label" parent="HUD" unique_id=420735008]
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 16.0
+offset_bottom = 12.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 32
+text = "0 km/h"
+
+[node name="Help" type="Label" parent="HUD" unique_id=697249494]
+offset_left = 16.0
+offset_top = 56.0
+offset_right = 16.0
+offset_bottom = 56.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+text = "W/S or arrows: throttle / brake-reverse   A/D: steer   Space: brake
+R: flip upright   Backspace: back to start   C: camera   F3: debug overlay"
+
+[node name="ChaseCamera" type="Camera3D" parent="." unique_id=1756955461 node_paths=PackedStringArray("target", "speed_label")]
+transform = Transform3D(-0.09246704, 0, 0.99571574, 0, 1, 0, -0.99571574, 0, -0.09246704, -49.720196, 6, -161.51715)
+current = true
+far = 900.0
+script = ExtResource("6_ns2mt")
+target = NodePath("../Truck")
+speed_label = NodePath("../HUD/Speed")
+
+[node name="LapManager" type="Node" parent="." unique_id=728640633 node_paths=PackedStringArray("truck", "spawn_area", "goal_area", "checkpoints")]
+script = ExtResource("7_hkep1")
+truck = NodePath("../Truck")
+spawn_area = NodePath("../SpawnArea")
+goal_area = NodePath("../GoalArea")
+checkpoints = [NodePath("../Checkpoint1"), NodePath("../Checkpoint2"), NodePath("../Checkpoint3")]
+
+[node name="TrackHUD" type="CanvasLayer" parent="." unique_id=617416490 node_paths=PackedStringArray("laps")]
+script = ExtResource("8_mdjv0")
+laps = NodePath("../LapManager")
